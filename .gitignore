@@ -1,0 +1,4 @@
+apk/assets/
+apk/build/
+*.apk
+*.class
